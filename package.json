@@ -1,0 +1,31 @@
+{
+  "name": "smart-mentor-mentee-system",
+  "version": "1.0.0",
+  "description": "Smart Mentor-Mentee Management System with Academic Record and Student Performance Monitoring",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node database/init_db.js"
+  },
+  "keywords": [
+    "mentor-mentee",
+    "academic-monitoring",
+    "bsc-cs",
+    "postgresql",
+    "c-analytics",
+    "python-dossier"
+  ],
+  "author": "Mengade Sarthak & Manjare Abhishek",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.3",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.4.0",
+    "pg": "^8.18.0"
+  }
+}
